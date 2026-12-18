@@ -1,0 +1,14 @@
+# Ambiente Python
+.venv/
+__pycache__/
+*.pyc
+
+# Base LFW: a licença não permite redistribuir as fotos
+dados/
+
+# Vetores faciais: dados biométricos de pessoas reais
+*.npz
+
+# Texto do artigo (não publicado) e anotações pessoais
+artigo/
+CONTEXTO-*.md

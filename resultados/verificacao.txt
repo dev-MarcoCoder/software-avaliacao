@@ -1,0 +1,8 @@
+LFW - verificação (6000 pares, 10 partes)
+Acurácia (validação cruzada): 99.12% ± 0.53
+Limiar escolhido na validação: 0.432 ± 0.011
+Acurácia com o limiar do SRA (0.62): 94.52% ± 1.41
+FAR no limiar do SRA: 0.07%    FRR no limiar do SRA: 10.90%
+AUC: 0.9994    EER: 0.80%
+TAR @ FAR=1%: 99.20%    TAR @ FAR=0,1%: 98.07%
+Fotos do teste sem rosto detectado: 0

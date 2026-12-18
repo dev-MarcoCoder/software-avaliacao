@@ -1,0 +1,5 @@
+Simulação: 20 turmas de 40 alunos, limiar 0.62, margem 0.05
+cadastro | rank-1 | certo | não reconhecido | trocado | intruso aceito
+1 foto(s) | 99.22% ± 0.99 | 89.25% ± 2.92 | 10.72% ± 2.94 | 0.03% ± 0.15 | 1.35% ± 1.16
+3 foto(s) | 99.76% ± 0.40 | 97.27% ± 1.31 | 2.67% ± 1.29 | 0.07% ± 0.21 | 2.12% ± 1.26
+5 foto(s) | 99.83% ± 0.30 | 98.89% ± 0.77 | 1.04% ± 0.78 | 0.07% ± 0.21 | 2.63% ± 1.44

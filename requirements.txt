@@ -1,0 +1,14 @@
+# Versões exatas usadas nos resultados do artigo (Python 3.11).
+# O PyTorch de CPU vem de um índice próprio:
+#   pip install --extra-index-url https://download.pytorch.org/whl/cpu -r requirements.txt
+# facenet-pytorch 2.6.0 exige Pillow >=10.2,<10.3 e torch >=2.2,<2.3: não atualize.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.2.2
+torchvision==0.17.2
+facenet-pytorch==2.6.0
+pillow==10.2.0
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
+pydantic==2.10.4
+pydantic-settings==2.7.0
+matplotlib==3.9.2
